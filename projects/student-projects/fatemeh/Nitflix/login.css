@@ -1,0 +1,108 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    font-family: "Netflix Sans", Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.top {
+    background: radial-gradient(ellipse at 50% 0%, rgba(150,30,20,.55), #000 70%);
+    flex: 1;
+    border-bottom: 1px solid #222;
+}
+
+.top header {
+    padding: 22px 40px;
+    border-bottom: 1px solid rgba(255,255,255,.15);
+}
+
+.logo {
+    color: #e50914;
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+.login-box {
+    width: 340px;
+    max-width: 90%;
+    margin: 60px auto 80px;
+}
+
+.login-box h1 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.login-box .sub {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 16px 12px;
+    background: rgba(22,22,22,.7);
+    border: 1px solid #8c8c8c;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.login-box .btn {
+    width: 100%;
+    background: #e50914;
+    color: #fff;
+    border: none;
+    padding: 14px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-box .btn:hover {
+    background: #c40812;
+}
+
+.msg {
+    color: #e87c03;
+    font-size: 13px;
+    margin: -8px 0 12px;
+    min-height: 16px;
+}
+
+.switch-line {
+    margin-top: 20px;
+}
+
+.switch-line a {
+    color: #fff;
+}
+
+footer {
+    background: rgba(0,0,0,.75);
+    color: #b3b3b3;
+    font-size: 13px;
+    padding: 30px 40px 50px;
+}
+
+footer .contact {
+    color: #fff;
+    text-decoration: underline;
+}
+
+footer p {
+    margin-top: 20px;
+}
