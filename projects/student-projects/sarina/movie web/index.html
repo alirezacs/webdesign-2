@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reel — Find your next movie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <a class="logo" href="./" aria-label="Reel home">
+        <span class="logo-mark" aria-hidden="true"></span>Reel
+      </a>
+      <form id="search-form" class="search" role="search">
+        <input id="search-input" type="search" placeholder="Search movies by title" aria-label="Search movies">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h1>Tonight's pick is somewhere in here.</h1>
+      <p>Browse what's popular, or search any title. Tap a poster for the story and trailer.</p>
+    </section>
+
+<nav class="tabs">
+  <button class="tab active" data-type="popular">Popular</button>
+  <button class="tab" data-type="top_rated">Top rated</button>
+  <button class="tab" data-type="upcoming">Coming soon</button>
+  <button class="tab" data-type="favorites">♥favorites</button>
+  <button id="surprise" class="tab surprise">🎲random</button>
+</nav>
+
+    <h2 id="results-title" class="results-title">Popular movies</h2>
+    <p id="message" class="message" role="status"></p>
+
+    <div id="movie-grid" class="grid"></div>
+
+    <div class="more">
+      <button id="load-more" class="load-more" hidden>Show more movies</button>
+    </div>
+  </main>
+
+  <div id="movie-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="modal-backdrop" class="modal-backdrop"></div>
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close" aria-label="Close details">&times;</button>
+      <img id="modal-poster" class="modal-poster" alt="">
+      <div class="modal-body">
+        <h2 id="modal-title"></h2>
+        <p id="modal-meta" class="modal-meta"></p>
+        <p id="modal-overview" class="modal-overview"></p>
+        <a id="modal-trailer" class="trailer" href="#" target="_blank" rel="noopener" hidden>Watch trailer on YouTube</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
