@@ -1,0 +1,261 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+    background: #080b14;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    width: 100%;
+    padding: 22px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #0d1220;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #168cff;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #168cff;
+}
+
+.header input {
+    padding: 12px 18px;
+    border: 1px solid #263650;
+    border-radius: 25px;
+    background: #151d2d;
+    color: white;
+    outline: none;
+}
+
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background: linear-gradient(90deg, #080b14, #102b50, #080b14);
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content span {
+    color: #168cff;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero-content h2 {
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    color: #aaa;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+.hero button {
+    padding: 13px 28px;
+    background: #168cff;
+    color: white;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #0065c9;
+    transform: translateY(-3px);
+}
+
+.movies, .genres {
+    padding: 50px 6%;
+}
+
+.movies h2, .genres h2 {
+    font-size: 25px;
+    margin-bottom: 30px;
+    border-left: 4px solid #168cff;
+    padding-left: 12px;
+}
+
+.movie-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+}
+
+.genre-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.genre-list button {
+    padding: 12px 25px;
+    background: #151d2d;
+    color: white;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.genre-list button:hover {
+    background: #168cff;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #0d1220;
+    color: #777;
+}
+
+@media (max-width: 900px) {
+    .movie-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero-content h2 {
+        font-size: 32px;
+    }
+
+    .movie-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.movie-card {
+    background: #111a2b;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+    padding-bottom: 15px;
+}
+
+.movie-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 20px #168cff55;
+}
+
+.movie-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.movie-card h3 {
+    font-size: 16px;
+    padding: 12px;
+}
+
+.movie-card p {
+    color: #168cff;
+    padding: 0 12px;
+}
+
+.favorite-btn {
+    margin: 12px;
+    padding: 9px 15px;
+    background: #168cff;
+    color: white;
+    border-radius: 6px;
+}
+
+.hero {
+    min-height: 450px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, #050816 5%, transparent 100%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 500px;
+}
+
+.hero-content h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.hero-content p {
+    line-height: 1.7;
+    color: #ddd;
+}
+
+.hero-content span {
+    color: #00aaff;
+    font-weight: bold;
+}
+
+#exploreBtn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #008cff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+

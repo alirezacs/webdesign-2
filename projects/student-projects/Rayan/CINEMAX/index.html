@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CINEMAX | Movie World</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+
+    <header class="header">
+
+        <h1 class="logo">CINEMAX</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#movies">Movies</a>
+            <a href="#genres">Genres</a>
+            <a href="#favorites">Favorites</a>
+        </nav>
+
+        <input type="text" id="searchInput"
+        placeholder="Search movies...">
+
+    </header>
+
+    <section class="hero" id="hero">
+
+    <div class="hero-content">
+        <span id="heroGenre">FEATURED MOVIE</span>
+
+        <h2 id="heroTitle">Loading...</h2>
+
+        <p id="heroInfo"></p>
+
+        <p id="heroDescription"></p>
+
+        <button id="exploreBtn">Explore Movies</button>
+    </div>
+
+</section>
+
+    <main>
+
+        <section class="movies" id="movies">
+
+            <h2>Popular Movies</h2>
+
+            <div class="movie-list" id="movieList"></div>
+
+        </section>
+
+        <section class="genres" id="genres">
+
+            <h2>Explore Genres</h2>
+            
+            <div class="genre-list">
+                <button data-genre="28">Action</button>
+                <button data-genre="35">Comedy</button>
+                <button data-genre="27">Horror</button>
+                <button data-genre="10749">Romance</button>
+                <button data-genre="878">Sci-Fi</button>
+            </div>
+
+        </section>
+
+        <section class="movies" id="favorites">
+
+            <h2>My Favorites ❤:heart:</h2>
+
+            <div class="movie-list" id="favoriteList"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>:copyright: 2026 CINEMAX | All Rights Reserved</p>
+    </footer>
+
+    <script src="./js/scripst.js"></script>
+
+</body>
+</html>
