@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlickStream | Movies & TV Shows</title>
+<link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+<!-- Demo login gate: this is a front-end prototype, not secure server authentication. -->
+<!-- <section class="login-screen" id="loginScreen" aria-label="FlickStream login">
+    <form class="login-box" id="loginForm" onsubmit="login(event)">
+        <div class="login-mark">▶</div>
+        <p class="login-kicker">WELCOME TO THE DARK SIDE</p>
+        <h1>Flick<span>Stream</span></h1>
+        <p class="login-subtitle">Your next story starts here.</p>
+        <label for="loginUsername">Username</label>
+        <input id="loginUsername" name="username" type="text" placeholder="Enter your username" autocomplete="username" required minlength="2">
+        <label for="loginPassword">Password</label>
+        <input id="loginPassword" name="password" type="password" placeholder="Enter any demo password" autocomplete="current-password" required minlength="4">
+        <button class="login-submit" type="submit">ENTER FLICKSTREAM <span>→</span></button>
+        <p class="login-note" id="loginNote">Demo login — no account is created.</p>
+    </form>
+</section> -->
+
+<section class="login-screen hidden" id="loginScreen">
+    <form class="login-box" id="loginForm">
+        <h1>Flick<span>Stream</span></h1>
+
+        <label>Username</label>
+        <input type="text" required>
+
+        <label>Password</label>
+        <input type="password" required>
+
+        <button class="login-submit" type="submit">
+            ENTER FLICKSTREAM
+        </button>
+    </form>
+</section>
+<header class="header">
+    <div class="logo">
+        <div class="logo-icon">▶</div>
+        <div class="logo-name">Flick<span>Stream</span></div>
+    </div>
+
+    <nav class="nav" id="nav">
+        <a href="#home" class="active">Home</a>
+        <a href="#movies">Movies</a>
+        <a href="#shows">TV Shows</a>
+        <a href="#live">Discover</a>
+    </nav>
+
+    <div class="header-actions">
+    <div class="header-search">
+        <span>⌕</span>
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search movies..."
+        >
+        <button id="clearSearch" type="button">×</button>
+    </div>
+    <button class="login-header" id="headerLoginButton" onclick="openLogin()">LOGIN</button>
+</div>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-background" id="heroBackground"></div>
+
+    <div class="hero-content">
+        <div class="eyebrow">FLICKSTREAM • FEATURED</div>
+        <h1 id="heroTitle">Loading...</h1>
+
+        <div class="hero-meta">
+            <span class="rating" id="heroRating">★ --</span>
+            <span id="heroYear">----</span>
+            <span id="heroGenre">Movie</span>
+        </div>
+
+        <p class="hero-description" id="heroDescription">
+            Discover your next favorite movie.
+        </p>
+
+        <div class="hero-buttons">
+            <button class="primary-button" onclick="openHeroDetails()">▶ &nbsp; Watch Now</button>
+            <button class="play-link" onclick="openHeroDetails()">
+                <span class="play-circle">▶</span> More Details
+            </button>
+        </div>
+    </div>
+
+    <div class="hero-dots" id="heroDots"></div>
+</section>
+
+<main>
+    <section class="section" id="continue">
+        <div class="section-heading">
+            <h2 class="section-title">Continue Watching</h2>
+            <a class="see-all" href="#movies">See all →</a>
+        </div>
+        <div class="movie-row" id="continueRow">
+            <div class="loading">Loading titles...</div>
+        </div>
+    </section>
+
+    <section class="section" id="shows">
+        <div class="section-heading">
+            <h2 class="section-title">Popular TV Shows</h2>
+            <a class="see-all" href="#shows">Explore all →</a>
+        </div>
+        <div class="movie-row" id="showsRow">
+            <div class="loading">Loading TV shows...</div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2 class="section-title">Browse by Genre</h2>
+            <a class="see-all" href="#movies">All genres →</a>
+        </div>
+        <div class="movie-row" id="genreRow">
+            <div class="loading">Loading genres...</div>
+        </div>
+    </section>
+
+    <section class="feature-banner" id="featureBanner">
+        <div class="feature-copy">
+            <div class="eyebrow">FEATURED THIS WEEK</div>
+            <h2 id="featureTitle">Discover<br>New Worlds</h2>
+            <p id="featureDescription">Find your next favorite story and enjoy a new cinematic adventure.</p>
+            <button class="primary-button" onclick="openFeatureDetails()">▶ &nbsp; Discover</button>
+        </div>
+    </section>
+
+    <section class="section" id="movies">
+        <div class="section-heading">
+            <h2 class="section-title">Original Movies</h2>
+            <a class="see-all" href="#movies">See all →</a>
+        </div>
+        <div class="movie-row" id="originalRow">
+            <div class="loading">Loading movies...</div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2 class="section-title">Trending Now</h2>
+            <a class="see-all" href="#movies">See all →</a>
+        </div>
+        <div class="movie-row" id="trendingRow">
+            <div class="loading">Loading trending movies...</div>
+        </div>
+    </section>
+
+    <section class="section" id="live">
+        <div class="section-heading">
+            <h2 class="section-title">Top Rated Movies</h2>
+            <a class="see-all" href="#movies">See all →</a>
+        </div>
+        <div class="movie-row" id="topRow">
+            <div class="loading">Loading top rated movies...</div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <h2 class="section-title">Upcoming Movies</h2>
+            <a class="see-all" href="#movies">See all →</a>
+        </div>
+        <div class="movie-row" id="upcomingRow">
+            <div class="loading">Loading upcoming movies...</div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div><strong>FlickStream</strong> — Your next favorite story starts here.</div>
+    <div>Home &nbsp; · &nbsp; Movies &nbsp; · &nbsp; TV Shows &nbsp; · &nbsp; Discover</div>
+    <div>© 2026 FlickStream</div>
+</footer>
+
+<div class="modal" id="movieModal" onclick="closeModalOutside(event)">
+    <div class="modal-card">
+        <button class="close-modal" onclick="closeModal()">×</button>
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+
+        <div class="modal-content">
+            <div class="eyebrow">FLICKSTREAM • DETAILS</div>
+            <h2 id="modalTitle">Movie title</h2>
+
+            <div class="modal-meta">
+                <span class="rating" id="modalRating">★ --</span>
+                <span id="modalYear">----</span>
+                <span id="modalGenre">Genre</span>
+            </div>
+
+            <p id="modalDescription"></p>
+            <div class="trailer-wrap" id="trailerWrap" hidden>
+                <iframe id="trailerFrame" title="Movie trailer" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <button class="primary-button" id="playTrailerButton" onclick="playTrailer()">▶ &nbsp; Play Trailer</button>
+            <p class="trailer-message" id="trailerMessage" aria-live="polite"></p>
+        </div>
+    </div>
+</div>
+<script src="script/script.js"></script>
+</body>
+</html>
+
+
+
+
+
