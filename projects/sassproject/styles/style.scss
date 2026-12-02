@@ -1,0 +1,16 @@
+$bgcolor: red;
+
+.br{
+    border-radius: 20px;
+}
+.box{
+    padding: 50px;
+    border: 10px solid #333;
+    background-color: $bgcolor;
+
+    @if 10 < 20{
+        border-color: blue;
+    }@else{
+        border-color: red;
+    }
+}

@@ -1,0 +1,12 @@
+.br {
+  border-radius: 20px;
+}
+
+.box {
+  padding: 50px;
+  border: 10px solid #333;
+  background-color: red;
+  border-color: blue;
+}
+
+/*# sourceMappingURL=style.css.map */
