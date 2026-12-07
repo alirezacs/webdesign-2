@@ -22,5 +22,19 @@
       "id": "uED7H53nUcI"
     }
   ],
+  "product": [
+    {
+      "title": "First Product",
+      "thumbnail": "https://dkstatics-public.digikala.com/digikala-products/2e55b5d8b247c10834512150f71194020a11deee_1661363134.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_80/format,webp",
+      "price": 20000,
+      "category_id": "pJlefp3yv48"
+    }
+  ],
+  "category": [
+    {
+      "name": "Mobile",
+      "image": "https://dkstatics-public.digikala.com/digikala-admin-landing/09a98a13c782e12a245930b4515d243b17734a33_1740821989.jpg"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }
