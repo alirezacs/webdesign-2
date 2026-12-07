@@ -1,0 +1,26 @@
+{
+  "user": [
+    {
+      "full_name": "Alireza",
+      "email": "a@a.com",
+      "phone": "09121111111",
+      "password": "123456",
+      "id": "7ovk3nHwzd4"
+    },
+    {
+      "full_name": "a",
+      "phone": "09121111112",
+      "email": "a@a2.com",
+      "password": "123456",
+      "id": "vFtPSm427i4"
+    },
+    {
+      "full_name": "Mamad",
+      "phone": "09121111113",
+      "email": "a2@gmail.com",
+      "password": "123456789",
+      "id": "uED7H53nUcI"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
