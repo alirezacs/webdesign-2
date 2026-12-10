@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Security Checker</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <div class="icon" id="icon">🔒</div>
+
+        <h1>URL Security Checker</h1>
+        <p class="description">
+            Check whether a website uses a secure HTTPS connection.
+        </p>
+
+        <form id="url-form">
+
+            <div class="input-group">
+                <label for="url-input">Website URL</label>
+
+                <input
+                    type="text"
+                    id="url-input"
+                    placeholder="https://example.com"
+                    required
+                >
+            </div>
+
+            <button type="submit" id="check-btn">
+                Check Security
+            </button>
+
+        </form>
+
+        <div class="result-container" id="result-container">
+
+            <h3>Security Result</h3>
+
+            <p id="status-result">
+                Status: Waiting for URL...
+            </p>
+
+            <p id="message-result">
+                Enter a website URL to check its security.
+            </p>
+
+        </div>
+
+    </main>
+
+</body>
+<script src="./js/script.js"></script>
+</html>
