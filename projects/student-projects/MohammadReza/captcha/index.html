@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAPTCHA Generator</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+
+    <div class="captcha-container">
+        <h1>CAPTCHA Verification</h1>
+        <p>Enter the 6-digit code shown below.</p>
+
+        <div class="captcha-box" id="captcha-code"></div>
+
+        <form id="captcha-form">
+            <input
+                type="text"
+                id="captcha-input"
+                placeholder="Enter CAPTCHA"
+                maxlength="6"
+                inputmode="numeric"
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit" id="submit-btn">Verify</button>
+        </form>
+
+        <p id="result-message"></p>
+    </div>
+
+    <script src="./js/script.js"></script>
+</body>
+</html>
