@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Finder</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Word Finder</h1>
+        <p class="description">Find and count words in a sentence.</p>
+
+        <form id="search-form">
+
+            <div class="input-group">
+                <label for="sentence">Your Sentence</label>
+                <textarea
+                    id="sentence"
+                    placeholder="Enter your sentence..."
+                    rows="4"
+                    required
+                ></textarea>
+            </div>
+
+            <div class="input-group">
+                <label for="word">Search Word</label>
+                <input
+                    type="text"
+                    id="word"
+                    placeholder="Enter a word..."
+                    required
+                >
+            </div>
+
+            <button type="submit" id="search-btn">
+                Find Word
+            </button>
+
+        </form>
+
+        <div class="result-container" id="result-container">
+
+            <h3>Search Results</h3>
+
+            <p id="found-result">
+                Word found: --
+            </p>
+
+            <p id="count-result">
+                Word count: --
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+<script src="./js/script.js"></script>
+</html>
